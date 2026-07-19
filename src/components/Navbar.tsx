@@ -132,7 +132,7 @@ export function Navbar() {
               })}
               <li className="mt-2">
                 <motion.a
-                  href="https://wa.me/c/918247026306"
+                  href=""
                   target="_blank"
                   rel="noopener noreferrer"
                   aria-label="Order on WhatsApp"
